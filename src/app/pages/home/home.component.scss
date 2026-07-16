@@ -1,0 +1,254 @@
+.hero-section {
+  background: linear-gradient(120deg, rgba(255, 244, 232, 0.96), rgba(255, 221, 185, 0.96));
+  padding: 2rem 0 4rem;
+}
+
+.py-lg-6 {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.28rem;
+  color: #a25220;
+  font-weight: 700;
+  font-size: 0.8rem;
+  margin-bottom: 1rem;
+}
+
+.hero-section h1,
+.section-heading h2,
+.contact-cta h2 {
+  font-family: 'Georgia', serif;
+  color: #3f2b1c;
+}
+
+.hero-section h1 {
+  font-size: clamp(2rem, 4.2vw, 3.4rem);
+  line-height: 1.1;
+  margin-bottom: 1rem;
+}
+
+.hero-copy {
+  font-size: 1.05rem;
+  color: #6d5642;
+  max-width: 620px;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 1rem;
+  margin: 1.6rem 0;
+  flex-wrap: wrap;
+}
+
+.btn-primary {
+  background: #a25220;
+  border-color: #a25220;
+  border-radius: 999px;
+  padding: 0.8rem 1.2rem;
+}
+
+.btn-primary:hover {
+  background: #7d3e17;
+  border-color: #7d3e17;
+}
+
+.btn-outline-light {
+  border-radius: 999px;
+  color: #7d3e17;
+  border-color: #7d3e17;
+}
+
+.hero-highlights {
+  display: flex;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+  margin-top: 1.75rem;
+}
+
+.hero-highlights div {
+  display: flex;
+  flex-direction: column;
+  background: rgba(255,255,255,0.7);
+  padding: 0.9rem 1rem;
+  border-radius: 1rem;
+}
+
+.hero-highlights strong {
+  font-size: 1.1rem;
+  color: #3f2b1c;
+}
+
+.hero-highlights span {
+  color: #6d5642;
+  font-size: 0.95rem;
+}
+
+.hero-card img,
+.gallery-preview {
+  width: 100%;
+  border-radius: 1.4rem;
+  box-shadow: 0 18px 40px rgba(78, 47, 23, 0.16);
+  object-fit: cover;
+}
+
+.hero-card {
+  overflow: hidden;
+  border-radius: 1.4rem;
+  box-shadow: 0 18px 40px rgba(78, 47, 23, 0.16);
+}
+
+.hero-card img {
+  min-height: 310px;
+  height: 100%;
+}
+
+.carousel-caption {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 1rem 1.25rem 1.25rem;
+  background: linear-gradient(180deg, transparent, rgba(63, 43, 28, 0.82));
+  text-align: left;
+}
+
+.carousel-badge {
+  display: inline-block;
+  padding: 0.35rem 0.7rem;
+  margin-bottom: 0.55rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.9);
+  color: #a25220;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.16rem;
+}
+
+.carousel-caption h3 {
+  font-size: 1.2rem;
+  color: #fff;
+  margin-bottom: 0.25rem;
+}
+
+.carousel-caption p {
+  color: #f8ecdd;
+  margin-bottom: 0;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+  width: 2.8rem;
+  height: 2.8rem;
+  top: 50%;
+  transform: translateY(-50%);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.8);
+  opacity: 1;
+}
+
+.carousel-control-prev {
+  left: 1rem;
+}
+
+.carousel-control-next {
+  right: 1rem;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  filter: invert(0.2);
+}
+
+@media (max-width: 767.98px) {
+  .hero-card img {
+    min-height: 250px;
+  }
+
+  .carousel-caption {
+    padding: 0.9rem 1rem 1rem;
+  }
+}
+
+.section-spacing {
+  padding-top: 4rem;
+}
+
+.section-heading {
+  margin-bottom: 1.8rem;
+}
+
+.section-heading h2 {
+  font-size: clamp(1.6rem, 2.2vw, 2.2rem);
+}
+
+.product-card,
+.info-card,
+.testimonial-card,
+.category-card {
+  border-radius: 1.25rem;
+  background: #fff;
+  box-shadow: 0 10px 30px rgba(56, 34, 14, 0.08);
+  padding: 1rem;
+  height: 100%;
+}
+
+.product-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 1rem;
+  margin-bottom: 1rem;
+}
+
+.tag {
+  color: #a25220;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.16rem;
+  font-weight: 700;
+}
+
+.info-card h3,
+.category-card h3,
+.product-card h3 {
+  font-size: 1.1rem;
+  color: #3f2b1c;
+}
+
+.testimonial-card p {
+  font-size: 1rem;
+  color: #5d4637;
+}
+
+.testimonial-card footer {
+  display: flex;
+  flex-direction: column;
+  color: #7d3e17;
+  font-weight: 700;
+  margin-top: 1rem;
+}
+
+.testimonial-card footer span {
+  font-size: 0.86rem;
+  color: #8b6b52;
+  font-weight: 500;
+}
+
+.category-card i {
+  display: inline-flex;
+  margin-bottom: 0.6rem;
+  font-size: 1.5rem;
+  color: #a25220;
+}
+
+.gallery-preview {
+  height: 220px;
+}
+
+.contact-cta {
+  background: linear-gradient(120deg, #fff4e7, #fbe9d6);
+  padding: 2rem;
+  border-radius: 1.5rem;
+}

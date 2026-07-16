@@ -1,0 +1,17 @@
+.section-heading h1 {
+  font-family: 'Georgia', serif;
+  color: #3f2b1c;
+  font-size: clamp(1.7rem, 2.3vw, 2.3rem);
+  max-width: 780px;
+}
+
+.btn-outline-primary {
+  border-radius: 999px;
+  color: #a25220;
+  border-color: #a25220;
+}
+
+.btn-outline-primary:hover {
+  background: #a25220;
+  color: white;
+}

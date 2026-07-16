@@ -1,0 +1,20 @@
+<section class="container py-5">
+  <div class="section-heading">
+    <p class="eyebrow">Gallery</p>
+    <h1>Discover the craft and elegance behind our brand.</h1>
+  </div>
+  <div class="row g-4">
+    <div class="col-sm-6 col-lg-4" *ngFor="let item of galleryItems">
+      <button class="gallery-card" type="button" (click)="openLightbox(item.image)">
+        <img [src]="item.image" [alt]="item.alt" />
+        <div class="gallery-caption">
+          <h3>{{ item.title }}</h3>
+        </div>
+      </button>
+    </div>
+  </div>
+
+  <div class="lightbox" *ngIf="selectedImage" (click)="closeLightbox()">
+    <img [src]="selectedImage" alt="Selected gallery preview" />
+  </div>
+</section>

@@ -1,0 +1,41 @@
+:host {
+  display: block;
+}
+
+main {
+  min-height: calc(100vh - 140px);
+}
+
+body {
+  scroll-behavior: smooth;
+}
+
+img {
+  display: block;
+}
+
+.btn {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.info-card {
+  background: #fff;
+  border-radius: 1.2rem;
+  padding: 1.2rem;
+  box-shadow: 0 10px 30px rgba(56, 34, 14, 0.08);
+  height: 100%;
+}
+
+.info-card h3 {
+  color: #3f2b1c;
+  margin-bottom: 0.7rem;
+}
+
+.info-card p {
+  color: #6d5642;
+  line-height: 1.7;
+}

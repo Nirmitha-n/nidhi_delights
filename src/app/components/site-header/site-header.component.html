@@ -1,0 +1,26 @@
+<header class="site-header">
+  <nav class="navbar navbar-expand-lg container py-3 px-3 px-lg-0">
+    <a class="navbar-brand" routerLink="/" (click)="closeMenu()">
+      <img src="assets/nidhi_logo.png" alt="Nidhi Delights logo" class="brand-logo" />
+      <span class="brand-text">
+        <strong>Nidhi Delights</strong>
+        <small>Premium Cookies & Snacks</small>
+      </span>
+    </a>
+
+    <button class="navbar-toggler" type="button" (click)="toggleMenu()" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" [class.show]="menuOpen">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item" *ngFor="let item of navItems">
+          <a class="nav-link" [routerLink]="item.route" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: item.route === '/' }" (click)="closeMenu()">{{ item.label }}</a>
+        </li>
+        <li class="nav-item ms-lg-3">
+          <a class="btn btn-brochure" routerLink="/brochure" (click)="closeMenu()">Download Brochure</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+</header>

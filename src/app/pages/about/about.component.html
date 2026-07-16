@@ -1,0 +1,45 @@
+<section class="container py-5">
+  <div class="row g-5 align-items-center">
+    <div class="col-lg-6">
+      <p class="eyebrow">About Nidhi Delights</p>
+      <h1>Where tradition meets premium indulgence.</h1>
+      <p class="lead">Nidhi Delights is a premium brand committed to transforming ordinary snacking moments into expressions of comfort, celebration, and hospitality.</p>
+    </div>
+    <div class="col-lg-6">
+      <div class="about-hero-card">
+        <img src="images/about.svg" alt="Baking and packaging craftsmanship" />
+      </div>
+    </div>
+  </div>
+
+  <div class="row g-4 mt-3">
+    <div class="col-md-4" *ngFor="let item of aboutHighlights">
+      <div class="info-card">
+        <h3>{{ item.title }}</h3>
+        <p>{{ item.description }}</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="row g-4 mt-4">
+    <div class="col-lg-6">
+      <div class="info-card">
+        <h3>Quality commitment</h3>
+        <p>We uphold stringent quality controls across sourcing, preparation, and packing to ensure every box reflects consistency and elegance.</p>
+      </div>
+    </div>
+    <div class="col-lg-6">
+      <div class="info-card">
+        <h3>Manufacturing excellence</h3>
+        <p>Modern production processes, careful handling, and a commitment to freshness allow us to deliver memorable products at scale.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="mt-5">
+    <h2 class="section-title">Brand values</h2>
+    <ul class="values-list">
+      <li *ngFor="let value of values">{{ value }}</li>
+    </ul>
+  </div>
+</section>

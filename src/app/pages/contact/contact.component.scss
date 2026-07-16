@@ -1,0 +1,27 @@
+.map-placeholder {
+  min-height: 260px;
+  border-radius: 1rem;
+  background: linear-gradient(135deg, rgba(162, 82, 32, 0.1), rgba(255, 232, 205, 0.85));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #7d3e17;
+  font-weight: 700;
+  margin-top: 1rem;
+}
+
+.social-links {
+  display: flex;
+  gap: 0.8rem;
+}
+
+.social-links a {
+  width: 42px;
+  height: 42px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #f7e7d4;
+  color: #a25220;
+}

@@ -1,0 +1,135 @@
+<section class="hero-section">
+  <div class="container py-5 py-lg-6">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-7">
+        <p class="eyebrow">Artisan Baking • Premium Gifting • Rich Flavors</p>
+        <h1>Indulgence, crafted for every cherished moment.</h1>
+        <p class="hero-copy">Nidhi Delights brings together timeless recipes, premium ingredients, and contemporary packaging to create cookies and snacks that feel as special as the occasions they celebrate.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary btn-lg" routerLink="/products">Explore Products</a>
+          <a class="btn btn-outline-light btn-lg" routerLink="/about">Our Story</a>
+        </div>
+        <div class="hero-highlights">
+          <div><strong>100%</strong><span>Premium ingredients</span></div>
+          <div><strong>24/7</strong><span>Ready for gifting</span></div>
+          <div><strong>6+</strong><span>Signature categories</span></div>
+        </div>
+      </div>
+      <div class="col-lg-5">
+        <div id="homeCarousel" class="carousel slide hero-card" data-bs-ride="carousel">
+          <div class="carousel-indicators">
+            <button *ngFor="let item of carouselItems; let i = index" type="button" data-bs-target="#homeCarousel" [attr.data-bs-slide-to]="i" [class.active]="i === 0" [attr.aria-label]="'Slide ' + (i + 1)"></button>
+          </div>
+          <div class="carousel-inner">
+            <div class="carousel-item" *ngFor="let item of carouselItems; let i = index" [class.active]="i === 0">
+              <img [src]="item.image" class="d-block w-100" [alt]="item.title" />
+              <div class="carousel-caption">
+                <span class="carousel-badge">{{ item.badge }}</span>
+                <h3>{{ item.title }}</h3>
+                <p>{{ item.description }}</p>
+              </div>
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#homeCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#homeCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="container section-spacing">
+  <div class="section-heading">
+    <p class="eyebrow">Featured selections</p>
+    <h2>Signature treats loved by modern households</h2>
+  </div>
+  <div class="row g-4">
+    <div class="col-md-6 col-lg-4" *ngFor="let product of featuredProducts">
+      <article class="product-card">
+        <img [src]="product.image" [alt]="product.name" />
+        <div class="card-body">
+          <p class="tag">{{ product.category }}</p>
+          <h3>{{ product.name }}</h3>
+          <p>{{ product.description }}</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="container section-spacing">
+  <div class="section-heading">
+    <p class="eyebrow">Why choose us</p>
+    <h2>Elevated quality in every bite</h2>
+  </div>
+  <div class="row g-4">
+    <div class="col-md-4" *ngFor="let item of whyChooseUs">
+      <div class="info-card">
+        <h3>{{ item.title }}</h3>
+        <p>{{ item.description }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="container section-spacing">
+  <div class="section-heading">
+    <p class="eyebrow">Loved by customers</p>
+    <h2>Stories from our community</h2>
+  </div>
+  <div class="row g-4">
+    <div class="col-md-4" *ngFor="let item of testimonials">
+      <blockquote class="testimonial-card">
+        <p>“{{ item.quote }}”</p>
+        <footer>{{ item.name }}<span>{{ item.role }}</span></footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="container section-spacing">
+  <div class="section-heading">
+    <p class="eyebrow">Explore our world</p>
+    <h2>Delicious categories, beautifully curated</h2>
+  </div>
+  <div class="row g-4">
+    <div class="col-md-6 col-lg-3" *ngFor="let category of categoryCards">
+      <div class="category-card">
+        <i [class]="category.icon"></i>
+        <h3>{{ category.title }}</h3>
+        <p>{{ category.description }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="container section-spacing">
+  <div class="section-heading">
+    <p class="eyebrow">Gallery preview</p>
+    <h2>A glimpse into our premium brand world</h2>
+  </div>
+  <div class="row g-3">
+    <div class="col-6 col-lg-3" *ngFor="let item of galleryItems">
+      <img class="gallery-preview" [src]="item.image" [alt]="item.alt" />
+    </div>
+  </div>
+</section>
+
+<section class="container section-spacing contact-cta">
+  <div class="row align-items-center g-4">
+    <div class="col-lg-8">
+      <p class="eyebrow">Ready to connect?</p>
+      <h2>Bring premium delight to your next celebration.</h2>
+      <p>Whether you are planning festive gifting, retail partnerships, or special hospitality moments, Nidhi Delights is ready to impress.</p>
+    </div>
+    <div class="col-lg-4 text-lg-end">
+      <a class="btn btn-primary btn-lg" routerLink="/contact">Contact Us</a>
+    </div>
+  </div>
+</section>

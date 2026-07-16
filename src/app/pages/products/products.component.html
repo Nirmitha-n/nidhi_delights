@@ -1,0 +1,19 @@
+<section class="container py-5">
+  <div class="section-heading">
+    <p class="eyebrow">Product range</p>
+    <h1>Explore our premium cookies, cakes, rusks, wafers, snacks, and gift packs.</h1>
+  </div>
+  <div class="row g-4">
+    <div class="col-md-6 col-lg-4" *ngFor="let product of products">
+      <article class="product-card">
+        <img [src]="product.image" [alt]="product.name" />
+        <div class="card-body">
+          <p class="tag">{{ product.category }}</p>
+          <h3>{{ product.name }}</h3>
+          <p>{{ product.description }}</p>
+          <a class="btn btn-outline-primary mt-3" routerLink="/contact">Know More</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,39 @@
+<footer class="site-footer">
+  <div class="container py-5">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <h4 class="footer-title">Nidhi Delights</h4>
+        <p class="footer-copy">Premium cookies and snacks crafted to bring warmth, elegance, and celebration to every occasion.</p>
+      </div>
+      <div class="col-lg-2 col-sm-6">
+        <h5>Quick Links</h5>
+        <ul class="list-unstyled footer-links">
+          <li><a routerLink="/">Home</a></li>
+          <li><a routerLink="/about">About</a></li>
+          <li><a routerLink="/products">Products</a></li>
+          <li><a routerLink="/gallery">Gallery</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-sm-6">
+        <h5>Contact</h5>
+        <ul class="list-unstyled footer-links">
+          <li>{{ contactDetails.address }}</li>
+          <li>{{ contactDetails.phone }}</li>
+          <li>{{ contactDetails.email }}</li>
+        </ul>
+      </div>
+      <div class="col-lg-3">
+        <h5>Follow Us</h5>
+        <div class="social-links">
+          <a *ngFor="let social of contactDetails.socials" [href]="social.url" target="_blank" rel="noreferrer">
+            <i [class]="social.icon"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Nidhi Delights. All rights reserved.</span>
+      <span>Crafted with care for memorable moments.</span>
+    </div>
+  </div>
+</footer>

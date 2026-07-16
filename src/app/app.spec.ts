@@ -14,10 +14,11 @@ describe('App', () => {
     expect(app).toBeTruthy();
   });
 
-  it('should render title', async () => {
+  it('should render the header and home content', async () => {
     const fixture = TestBed.createComponent(App);
     await fixture.whenStable();
     const compiled = fixture.nativeElement as HTMLElement;
-    expect(compiled.querySelector('h1')?.textContent).toContain('Hello, nidhi-delights');
+    expect(compiled.textContent).toContain('Nidhi Delights');
+    expect(compiled.textContent).toContain('Premium Cookies & Snacks');
   });
 });
